@@ -1,0 +1,2819 @@
+{
+  "domains": [
+    {
+      "name": "Patient Access & Growth",
+      "desc": "Acquire, triage, and place patients into appropriate care while maximizing access and demand conversion.",
+      "color": "#B3DB31",
+      "owner": "Maya Chen — SVP Patient Growth",
+      "caps": [
+        {
+          "id": "l2-demand-capture",
+          "n": "Demand Capture",
+          "p": "Every signal of patient interest (inbound, referred, partner-sourced, or campaign-driven) is captured as an identifiable lead with attributable source.",
+          "m": 2,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Marketing attribution intake",
+              "p": "Converts anonymous interest into an identifiable lead and tracks source",
+              "m": 2,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 48
+            },
+            {
+              "n": "Referral intake",
+              "p": "Registers demand coming from another human/provider",
+              "m": 2,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 48
+            },
+            {
+              "n": "Partner lead ingestion",
+              "p": "Registers demand coming from an external organization/system",
+              "m": 2,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 48
+            },
+            {
+              "n": "Campaign response capture",
+              "p": "Registers demand generated from outreach activity",
+              "m": 2,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 48
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 4.2,
+          "tgt": 5,
+          "apps": [
+            "app-sf",
+            "app-segment",
+            "app-zocdoc"
+          ],
+          "owner": "Maya Chen — SVP Patient Growth",
+          "gap": 3,
+          "ps": 48
+        },
+        {
+          "id": "l2-identity-eligibility",
+          "n": "Identity & Eligibility",
+          "p": "Each prospective patient is uniquely identified across records, with active coverage, benefits, and expected financial responsibility known before service.",
+          "m": 1,
+          "pa": 5,
+          "s": 5,
+          "subs": [
+            {
+              "n": "Patient identity resolution",
+              "p": "Confirms who the patient is across records",
+              "m": 1,
+              "pa": 5,
+              "s": 5,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 100
+            },
+            {
+              "n": "Coverage discovery",
+              "p": "Finds the patient’s active insurance coverage",
+              "m": 2,
+              "pa": 5,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 30
+            },
+            {
+              "n": "Benefits determination",
+              "p": "Determines covered services and limitations",
+              "m": 2,
+              "pa": 5,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 30
+            },
+            {
+              "n": "Financial responsibility determination",
+              "p": "Calculates expected patient cost",
+              "m": 2,
+              "pa": 5,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 30
+            }
+          ],
+          "tier": "Core",
+          "spend": 3.1,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-availity",
+            "app-phreesia"
+          ],
+          "owner": "Maya Chen — SVP Patient Growth",
+          "gap": 4,
+          "ps": 100
+        },
+        {
+          "id": "l2-clinical-triage-matching",
+          "n": "Clinical Triage & Matching",
+          "p": "Each patient's clinical need is assessed for urgency and routed to the right care type, specialty, and clinician.",
+          "m": 1,
+          "pa": 5,
+          "s": 5,
+          "subs": [
+            {
+              "n": "Needs assessment",
+              "p": "Captures reason for care and presenting issues",
+              "m": 1,
+              "pa": 4,
+              "s": 5,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 80
+            },
+            {
+              "n": "Acuity determination",
+              "p": "Determines urgency and risk level",
+              "m": 1,
+              "pa": 4,
+              "s": 5,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 80
+            },
+            {
+              "n": "Service recommendation",
+              "p": "Recommends appropriate care type",
+              "m": 1,
+              "pa": 4,
+              "s": 5,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 80
+            },
+            {
+              "n": "Clinician matching",
+              "p": "Selects best-fit provider",
+              "m": 3,
+              "pa": 3,
+              "s": 5,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 30
+            },
+            {
+              "n": "Specialty routing",
+              "p": "Routes to correct specialty program",
+              "m": 1,
+              "pa": 5,
+              "s": 5,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 100
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 2.8,
+          "tgt": 5,
+          "apps": [
+            "app-bcare",
+            "app-schedmd",
+            "app-databricks"
+          ],
+          "owner": "Maya Chen — SVP Patient Growth",
+          "gap": 4,
+          "ps": 100
+        },
+        {
+          "id": "l2-scheduling-placement",
+          "n": "Scheduling & Placement",
+          "p": "Patients are placed into the right appointment with the right clinician at the right location and time, and rebalanced as availability shifts.",
+          "m": 1,
+          "pa": 4,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Availability orchestration",
+              "p": "Finds viable appointment options",
+              "m": 4,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 6
+            },
+            {
+              "n": "Slot optimization",
+              "p": "Allocates appointments efficiently",
+              "m": 1,
+              "pa": 4,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 48
+            },
+            {
+              "n": "Multi-location placement",
+              "p": "Chooses appropriate care location",
+              "m": 3,
+              "pa": 3,
+              "s": 2,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 12
+            },
+            {
+              "n": "Waitlist management",
+              "p": "Fills openings from waiting patients",
+              "m": 1,
+              "pa": 4,
+              "s": 2,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 32
+            },
+            {
+              "n": "Rescheduling & cancellation",
+              "p": "Modifies existing appointments",
+              "m": 2,
+              "pa": 4,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 24
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 6.4,
+          "tgt": 5,
+          "apps": [
+            "app-schedmd",
+            "app-athena",
+            "app-zocdoc"
+          ],
+          "owner": "Maya Chen — SVP Patient Growth",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-intake-onboarding",
+          "n": "Intake & Onboarding",
+          "p": "New patients arrive at their first visit fully registered, consented, documented, and prepared.",
+          "m": 1,
+          "pa": 2,
+          "s": 2,
+          "subs": [
+            {
+              "n": "Registration",
+              "p": "Creates patient record",
+              "m": 5,
+              "pa": 1,
+              "s": 2,
+              "tgt": 5,
+              "gap": 0,
+              "ps": 0
+            },
+            {
+              "n": "Consents collection",
+              "p": "Obtains required legal permissions",
+              "m": 3,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 8
+            },
+            {
+              "n": "Documentation completion",
+              "p": "Collects required intake forms",
+              "m": 3,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 8
+            },
+            {
+              "n": "Pre-visit readiness",
+              "p": "Confirms patient prepared for visit",
+              "m": 1,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 16
+            }
+          ],
+          "tier": "Core",
+          "spend": 2.6,
+          "tgt": 5,
+          "apps": [
+            "app-phreesia",
+            "app-portal",
+            "app-athena"
+          ],
+          "owner": "Maya Chen — SVP Patient Growth",
+          "gap": 4,
+          "ps": 16
+        }
+      ]
+    },
+    {
+      "name": "Care Delivery",
+      "desc": "Execute clinical services and coordinate treatment interactions between patients and clinicians.",
+      "color": "#3FB7A8",
+      "owner": "Dr. Marcus Reed — Chief Medical Officer",
+      "caps": [
+        {
+          "id": "l2-encounter-management",
+          "n": "Encounter Management",
+          "p": "Clinical sessions — in-person, remote, or group — are initiated, supported, and concluded reliably.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Visit orchestration",
+              "p": "Initiates and manages the visit",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Session management",
+              "p": "Manages session timing and status",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Remote care enablement",
+              "p": "Enables remote sessions",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Group session coordination",
+              "p": "Manages multi-patient sessions",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 14.8,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-nextgen",
+            "app-portal"
+          ],
+          "owner": "Dr. Marcus Reed — Chief Medical Officer",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-clinical-documentation",
+          "n": "Clinical Documentation",
+          "p": "Each encounter produces a complete, structured clinical record (notes, assessments, treatment plans) usable for continuity, billing, and quality.",
+          "m": 1,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Progress notes",
+              "p": "Records visit outcomes",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Treatment plans",
+              "p": "Defines care plan",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Clinical assessments",
+              "p": "Captures clinical evaluations",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Clinical forms management",
+              "p": "Manages clinical documentation templates",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            }
+          ],
+          "tier": "Core",
+          "spend": 11.2,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-nextgen",
+            "app-dialpad"
+          ],
+          "owner": "Dr. Marcus Reed — Chief Medical Officer",
+          "gap": 4,
+          "ps": 64
+        },
+        {
+          "id": "l2-care-coordination",
+          "n": "Care Coordination",
+          "p": "Patient care is continuous across visits, providers, and care settings, with timely follow-up and information exchange.",
+          "m": 1,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Follow-up management",
+              "p": "Schedules ongoing care",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Care team collaboration",
+              "p": "Shares patient information internally",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "External provider communication",
+              "p": "Exchanges info with outside providers",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Transitions of care",
+              "p": "Manages movement between care settings/services",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 5.6,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-sf"
+          ],
+          "owner": "Dr. Marcus Reed — Chief Medical Officer",
+          "gap": 4,
+          "ps": 64
+        },
+        {
+          "id": "l2-medication-management",
+          "n": "Medication Management",
+          "p": "Medications are prescribed, monitored, refilled, and coordinated with pharmacies safely and on schedule.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Prescribing workflows",
+              "p": "Issues medication prescriptions",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            },
+            {
+              "n": "Refill management",
+              "p": "Handles medication renewals",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Medication monitoring",
+              "p": "Tracks medication effects and adherence",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Pharmacy coordination",
+              "p": "Communicates with pharmacies",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Core",
+          "spend": 4.1,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-surescripts"
+          ],
+          "owner": "Dr. Marcus Reed — Chief Medical Officer",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-specialty-services",
+          "n": "Specialty Services",
+          "p": "Patients needing higher-acuity or program-based care are enrolled, managed against protocol, and tracked for adherence.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Higher acuity programs",
+              "p": "Manages intensive treatment programs",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            },
+            {
+              "n": "Program enrollment",
+              "p": "Registers patient into programs",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Protocol tracking",
+              "p": "Tracks adherence to treatment protocols",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 3.4,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-bcare"
+          ],
+          "owner": "Dr. Marcus Reed — Chief Medical Officer",
+          "gap": 4,
+          "ps": 24
+        }
+      ]
+    },
+    {
+      "name": "Clinical Quality & Outcomes",
+      "desc": "Measure, guide, and improve clinical effectiveness, safety, and patient health outcomes.",
+      "color": "#6BA572",
+      "owner": "Dr. Priya Patel — VP Clinical Quality",
+      "caps": [
+        {
+          "id": "l2-measurement-based-care",
+          "n": "Measurement-Based Care",
+          "p": "Patient outcomes are systematically measured, tracked over time, and flagged when results diverge from expectation.",
+          "m": 3,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Outcome survey scheduling",
+              "p": "Schedules outcome surveys",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Score capture",
+              "p": "Records assessment scores",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Outcome tracking",
+              "p": "Tracks patient improvement",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Clinical alerts",
+              "p": "Flags concerning results",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 2.1,
+          "tgt": 5,
+          "apps": [
+            "app-bcare",
+            "app-snowflake",
+            "app-tableau"
+          ],
+          "owner": "Dr. Priya Patel — VP Clinical Quality",
+          "gap": 2,
+          "ps": 32
+        },
+        {
+          "id": "l2-care-pathways",
+          "n": "Care Pathways",
+          "p": "Treatment follows validated clinical pathways with appropriate step-up/step-down decisions and ongoing risk monitoring.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Protocol adherence",
+              "p": "Ensures standard care steps followed",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Step-up / Step-down recommendations",
+              "p": "Adjusts care intensity",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Risk monitoring",
+              "p": "Monitors safety risks",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 1.4,
+          "tgt": 5,
+          "apps": [
+            "app-bcare",
+            "app-databricks"
+          ],
+          "owner": "Dr. Priya Patel — VP Clinical Quality",
+          "gap": 4,
+          "ps": 24
+        },
+        {
+          "id": "l2-population-health",
+          "n": "Population Health",
+          "p": "Patient populations are monitored as cohorts for engagement, deterioration, and relapse risk.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Cohort monitoring",
+              "p": "Tracks patient groups",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Non-engagement detection",
+              "p": "Identifies disengaged patients",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Relapse prevention triggers",
+              "p": "Detects deterioration early",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 1.8,
+          "tgt": 5,
+          "apps": [
+            "app-snowflake",
+            "app-databricks",
+            "app-tableau"
+          ],
+          "owner": "Dr. Priya Patel — VP Clinical Quality",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-clinical-governance",
+          "n": "Clinical Governance",
+          "p": "Clinical practice is supervised, reviewed, and bounded by current clinical policy and standards.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Supervision workflows",
+              "p": "Supports clinical oversight",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            },
+            {
+              "n": "Case reviews",
+              "p": "Reviews complex cases",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Clinical policy management",
+              "p": "Maintains care standards",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            }
+          ],
+          "tier": "Core",
+          "spend": 2.6,
+          "tgt": 5,
+          "apps": [
+            "app-bcare",
+            "app-confluence"
+          ],
+          "owner": "Dr. Priya Patel — VP Clinical Quality",
+          "gap": 4,
+          "ps": 24
+        }
+      ]
+    },
+    {
+      "name": "Revenue & Payer Operations",
+      "desc": "Ensure services are authorized, coded, billed, and reimbursed accurately and compliantly.",
+      "color": "#D8A03C",
+      "owner": "Tom Bauer — SVP Revenue Cycle",
+      "caps": [
+        {
+          "id": "l2-coverage-authorization",
+          "n": "Coverage & Authorization",
+          "p": "Every service is authorized and validated against active coverage before delivery, minimizing downstream denials.",
+          "m": 3,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Pre-service eligibility re-verification",
+              "p": "Confirms coverage before service",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Prior authorization management",
+              "p": "Obtains payer approval",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Referral validation",
+              "p": "Validates required referrals",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            }
+          ],
+          "tier": "Core",
+          "spend": 7.8,
+          "tgt": 5,
+          "apps": [
+            "app-availity",
+            "app-athena"
+          ],
+          "owner": "Tom Bauer — SVP Revenue Cycle",
+          "gap": 2,
+          "ps": 32
+        },
+        {
+          "id": "l2-charge-capture",
+          "n": "Charge Capture",
+          "p": "Every billable service is correctly coded, validated, and reconciled to its encounter.",
+          "m": 1,
+          "pa": 3,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Coding support",
+              "p": "Assigns billing codes",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Service validation",
+              "p": "Confirms billable services",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Encounter reconciliation",
+              "p": "Matches services to visits",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Core",
+          "spend": 5.2,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-availity"
+          ],
+          "owner": "Tom Bauer — SVP Revenue Cycle",
+          "gap": 4,
+          "ps": 36
+        },
+        {
+          "id": "l2-claims-management",
+          "n": "Claims Management",
+          "p": "Claims are submitted, denials are worked, and appeals are pursued to capture earned reimbursement.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Claim submission",
+              "p": "Sends claims to payers",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            },
+            {
+              "n": "Rejections & denials",
+              "p": "Handles payer rejections",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Appeals",
+              "p": "Disputes denied claims",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 12.6,
+          "tgt": 5,
+          "apps": [
+            "app-availity",
+            "app-athena"
+          ],
+          "owner": "Tom Bauer — SVP Revenue Cycle",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-patient-billing",
+          "n": "Patient Billing",
+          "p": "Patients receive accurate statements, manageable payment options, and respectful collections support for outstanding balances.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Statements",
+              "p": "Generates patient bills",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Payment plans",
+              "p": "Arranges payment schedules",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            },
+            {
+              "n": "Collections support",
+              "p": "Manages unpaid balances",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Commodity",
+          "spend": 4.4,
+          "tgt": 5,
+          "apps": [
+            "app-athena",
+            "app-portal"
+          ],
+          "owner": "Tom Bauer — SVP Revenue Cycle",
+          "gap": 4,
+          "ps": 24
+        },
+        {
+          "id": "l2-value-based-care",
+          "n": "Value-Based Care",
+          "p": "Performance against value-based contracts is tracked, reported, and risk-adjusted to capture full earned reimbursement.",
+          "m": 2,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Contract performance tracking",
+              "p": "Tracks contract metrics",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Quality measure reporting",
+              "p": "Reports quality outcomes",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Risk adjustment",
+              "p": "Adjusts payments for patient complexity",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 3.8,
+          "tgt": 5,
+          "apps": [
+            "app-snowflake",
+            "app-tableau",
+            "app-availity"
+          ],
+          "owner": "Tom Bauer — SVP Revenue Cycle",
+          "gap": 3,
+          "ps": 48
+        }
+      ]
+    },
+    {
+      "name": "Provider & Network Management",
+      "desc": "Recruit, enable, and optimize clinicians and care supply across locations, specialties, and capacity.",
+      "color": "#5784B0",
+      "owner": "Lisa Okafor — SVP Workforce & Network",
+      "caps": [
+        {
+          "id": "l2-provider-lifecycle",
+          "n": "Provider Lifecycle",
+          "p": "Clinicians move from candidate to fully credentialed, payer-enrolled, directory-published, and active-for-care without delay.",
+          "m": 1,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Recruiting pipeline intake",
+              "p": "Captures candidate providers",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Credentialing",
+              "p": "Verifies qualifications",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Enrollment with payers",
+              "p": "Registers with insurers",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Directory publishing",
+              "p": "Shares provider info externally",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Clinician onboarding",
+              "p": "Activates provider for care delivery",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            }
+          ],
+          "tier": "Core",
+          "spend": 6.1,
+          "tgt": 5,
+          "apps": [
+            "app-symplr",
+            "app-workday"
+          ],
+          "owner": "Lisa Okafor — SVP Workforce & Network",
+          "gap": 4,
+          "ps": 64
+        },
+        {
+          "id": "l2-workforce-operations",
+          "n": "Workforce Operations",
+          "p": "Clinician schedules, caseloads, and capacity are managed to match demand while respecting clinician preferences and limits.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Scheduling preferences",
+              "p": "Captures provider availability rules",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Caseload management",
+              "p": "Balances patient assignments",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Productivity tracking",
+              "p": "Measures provider utilization",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Capacity planning",
+              "p": "Forecasts staffing needs",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 8.4,
+          "tgt": 5,
+          "apps": [
+            "app-workday",
+            "app-schedmd"
+          ],
+          "owner": "Lisa Okafor — SVP Workforce & Network",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-provider-experience",
+          "n": "Provider Experience",
+          "p": "Clinicians spend more time on care and less on administrative friction, with timely access to operational support.",
+          "m": 1,
+          "pa": 3,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Task management",
+              "p": "Manages provider work tasks",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Admin burden reduction",
+              "p": "Minimizes administrative effort",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Support services access",
+              "p": "Provides operational support",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 1.6,
+          "tgt": 5,
+          "apps": [
+            "app-portal",
+            "app-m365",
+            "app-dialpad"
+          ],
+          "owner": "Lisa Okafor — SVP Workforce & Network",
+          "gap": 4,
+          "ps": 36
+        },
+        {
+          "id": "l2-network-optimization",
+          "n": "Network Optimization",
+          "p": "The provider network is shaped to cover demand geographically and across specialties, including external referral relationships.",
+          "m": 3,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Geographic coverage planning",
+              "p": "Plans service coverage areas",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Specialty distribution",
+              "p": "Balances specialties",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Referral network relationships",
+              "p": "Manages external referral partners",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 2.2,
+          "tgt": 5,
+          "apps": [
+            "app-snowflake",
+            "app-tableau"
+          ],
+          "owner": "Lisa Okafor — SVP Workforce & Network",
+          "gap": 2,
+          "ps": 32
+        }
+      ]
+    },
+    {
+      "name": "Digital Experience & Engagement",
+      "desc": "Orchestrate patient and staff interactions across channels, communications, and self-service journeys.",
+      "color": "#DD7D6E",
+      "owner": "Janelle Park — VP Digital Experience",
+      "caps": [
+        {
+          "id": "l2-session-journey-management",
+          "n": "Session & Journey Management",
+          "p": "Patient and staff interactions are continuous across channels and devices, with context preserved through the workflow.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Cross-channel session continuity",
+              "p": "Maintains session across channels",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Context persistence",
+              "p": "Retains user state",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Journey orchestration",
+              "p": "Guides user through workflow",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            }
+          ],
+          "tier": "Core",
+          "spend": 1.9,
+          "tgt": 5,
+          "apps": [
+            "app-segment",
+            "app-sf"
+          ],
+          "owner": "Janelle Park — VP Digital Experience",
+          "gap": 4,
+          "ps": 24
+        },
+        {
+          "id": "l2-communication-notifications",
+          "n": "Communication & Notifications",
+          "p": "The right message reaches the right person at the right time through the right channel — across reminders, campaigns, and conversations.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Messaging delivery",
+              "p": "Sends communications",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Reminders",
+              "p": "Sends appointment reminders",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Campaign messaging",
+              "p": "Sends outreach campaigns",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Conversation management",
+              "p": "Handles multi-step conversations",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 3.8,
+          "tgt": 5,
+          "apps": [
+            "app-twilio",
+            "app-segment",
+            "app-sf"
+          ],
+          "owner": "Janelle Park — VP Digital Experience",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-self-service",
+          "n": "Self-Service",
+          "p": "Patients can manage their profile, appointments, forms, and progress without staff intervention.",
+          "m": 1,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Profile management",
+              "p": "Allows user info updates",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Appointment management",
+              "p": "Enables self booking changes",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Form completion",
+              "p": "Collects forms online",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Status tracking",
+              "p": "Shows progress updates",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 4.2,
+          "tgt": 5,
+          "apps": [
+            "app-portal",
+            "app-phreesia"
+          ],
+          "owner": "Janelle Park — VP Digital Experience",
+          "gap": 4,
+          "ps": 64
+        },
+        {
+          "id": "l2-experience-personalization",
+          "n": "Experience Personalization",
+          "p": "Content, recommendations, and next-best actions are tailored to each patient's care state and journey stage.",
+          "m": 2,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Content tailoring",
+              "p": "Adapts displayed content",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Next-best-care nudging",
+              "p": "Suggests care options",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Next best actions",
+              "p": "Suggests next steps",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 1.2,
+          "tgt": 5,
+          "apps": [
+            "app-segment",
+            "app-databricks",
+            "app-portal"
+          ],
+          "owner": "Janelle Park — VP Digital Experience",
+          "gap": 3,
+          "ps": 48
+        }
+      ]
+    },
+    {
+      "name": "Intelligence & Data Platform",
+      "desc": "Create trusted data and decision support to drive operations, clinical insight, forecasting, and automation.",
+      "color": "#5E5BAA",
+      "owner": "Raj Mehta — Chief Data Officer",
+      "caps": [
+        {
+          "id": "l2-data-foundation",
+          "n": "Data Foundation",
+          "p": "A trusted, longitudinal, quality-managed data layer is available as the single source for reporting, operations, and intelligence.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Master data management",
+              "p": "Maintains core reference data",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Longitudinal patient record",
+              "p": "Aggregates patient history",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            },
+            {
+              "n": "Data quality management",
+              "p": "Ensures accurate data",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            }
+          ],
+          "tier": "Core",
+          "spend": 9.4,
+          "tgt": 5,
+          "apps": [
+            "app-snowflake",
+            "app-fivetran",
+            "app-mulesoft"
+          ],
+          "owner": "Raj Mehta — Chief Data Officer",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-analytics-insights",
+          "n": "Analytics & Insights",
+          "p": "Operational, funnel, and clinical performance is visible through timely, reliable analytics.",
+          "m": 1,
+          "pa": 3,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Operational reporting",
+              "p": "Reports business performance",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Funnel analytics",
+              "p": "Tracks conversion performance",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Clinical outcome analytics",
+              "p": "Measures treatment outcomes",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 4.8,
+          "tgt": 5,
+          "apps": [
+            "app-tableau",
+            "app-snowflake"
+          ],
+          "owner": "Raj Mehta — Chief Data Officer",
+          "gap": 4,
+          "ps": 36
+        },
+        {
+          "id": "l2-decision-intelligence",
+          "n": "Decision Intelligence",
+          "p": "Predictive models inform matching, scheduling, and capacity decisions before the fact, not after.",
+          "m": 1,
+          "pa": 3,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Matching models",
+              "p": "Predicts best provider fit",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "No-show prediction",
+              "p": "Predicts missed appointments",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Capacity forecasting",
+              "p": "Predicts demand vs supply",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 2.1,
+          "tgt": 5,
+          "apps": [
+            "app-databricks",
+            "app-snowflake"
+          ],
+          "owner": "Raj Mehta — Chief Data Officer",
+          "gap": 4,
+          "ps": 36
+        },
+        {
+          "id": "l2-intelligent-automation",
+          "n": "Intelligent automation",
+          "p": "Staff work is augmented with documentation, workflow, and decision-support agents that reduce manual effort and accelerate response.",
+          "m": 3,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Documentation assistance",
+              "p": "Assists note creation",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Workflow automation",
+              "p": "Automates tasks",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Agent decision support",
+              "p": "Assists staff decisions",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 2.8,
+          "tgt": 5,
+          "apps": [
+            "app-databricks",
+            "app-dialpad",
+            "app-m365"
+          ],
+          "owner": "Raj Mehta — Chief Data Officer",
+          "gap": 2,
+          "ps": 32
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem & Interoperability Platform",
+      "desc": "Expose and integrate capabilities with partners, payers, and external systems through standardized interfaces.",
+      "color": "#4FBCD0",
+      "owner": "David Kim — VP Platform Engineering",
+      "caps": [
+        {
+          "id": "l2-capability-externalization",
+          "n": "Capability externalization",
+          "p": "Internal capabilities (lookup, matching, booking) are safely exposed to external partners as reusable services.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Provider Lookup APIs",
+              "p": "Provider lookup",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Matching APIs",
+              "p": "Externalized matching service",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Booking APIs",
+              "p": "Externalized scheduling service",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            }
+          ],
+          "tier": "Differentiating",
+          "spend": 1.2,
+          "tgt": 5,
+          "apps": [
+            "app-mulesoft"
+          ],
+          "owner": "David Kim — VP Platform Engineering",
+          "gap": 4,
+          "ps": 24
+        },
+        {
+          "id": "l2-partner-integrations",
+          "n": "Partner Integrations",
+          "p": "Referral sources, digital therapeutics, health plans, and marketplaces are integrated into the patient journey.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Referral partners",
+              "p": "Integrates referral sources",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Digital therapeutics",
+              "p": "Connects treatment apps",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Health plans",
+              "p": "Integrates insurers",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Marketplaces",
+              "p": "Integrates third-party directories",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 3.6,
+          "tgt": 5,
+          "apps": [
+            "app-mulesoft",
+            "app-availity"
+          ],
+          "owner": "David Kim — VP Platform Engineering",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-event-workflow-integration",
+          "n": "Event & Workflow Integration",
+          "p": "Real-time events and workflows flow across internal and partner systems, including bookings surfaced in partner properties.",
+          "m": 1,
+          "pa": 3,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Real-time event publishing",
+              "p": "Shares events instantly",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "External workflow triggers",
+              "p": "Triggers partner processes",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Partner-surface booking",
+              "p": "Enables booking in partner apps",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 1.8,
+          "tgt": 5,
+          "apps": [
+            "app-mulesoft"
+          ],
+          "owner": "David Kim — VP Platform Engineering",
+          "gap": 4,
+          "ps": 36
+        },
+        {
+          "id": "l2-platform-governance",
+          "n": "Platform Governance",
+          "p": "Partner access is onboarded, monitored, and permission-managed against published rules.",
+          "m": 3,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Partner onboarding",
+              "p": "Approves integrations",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Usage monitoring",
+              "p": "Tracks API usage",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Access controls",
+              "p": "Manages partner permissions",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 1.4,
+          "tgt": 5,
+          "apps": [
+            "app-mulesoft",
+            "app-okta"
+          ],
+          "owner": "David Kim — VP Platform Engineering",
+          "gap": 2,
+          "ps": 32
+        }
+      ]
+    },
+    {
+      "name": "Enterprise Operations & Support",
+      "desc": "Run internal business services that enable staff productivity and operational coordination.",
+      "color": "#9B8466",
+      "owner": "Sara Lopez — VP Enterprise Operations",
+      "caps": [
+        {
+          "id": "l2-contact-center-operations",
+          "n": "Contact Center Operations",
+          "p": "Inbound interactions are routed efficiently, supported with agent guidance, and monitored for service quality.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Interaction routing",
+              "p": "Directs incoming contacts",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Agent assistance",
+              "p": "Supports agents during calls",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Quality monitoring",
+              "p": "Evaluates service quality",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            }
+          ],
+          "tier": "Core",
+          "spend": 11.4,
+          "tgt": 5,
+          "apps": [
+            "app-five9",
+            "app-dialpad",
+            "app-sf"
+          ],
+          "owner": "Sara Lopez — VP Enterprise Operations",
+          "gap": 4,
+          "ps": 24
+        },
+        {
+          "id": "l2-knowledge-case-management",
+          "n": "Knowledge & Case Management",
+          "p": "Operational issues and internal requests are resolved against documented knowledge and tracked to closure.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Issue resolution workflows",
+              "p": "Manages problem resolution",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Internal service requests",
+              "p": "Handles internal support tickets",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Operational documentation",
+              "p": "Maintains internal knowledge",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Core",
+          "spend": 2.2,
+          "tgt": 5,
+          "apps": [
+            "app-jira",
+            "app-confluence",
+            "app-zendesk"
+          ],
+          "owner": "Sara Lopez — VP Enterprise Operations",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-business-administration",
+          "n": "Business Administration",
+          "p": "Vendor, facility, and employee administrative needs are met as a reliable internal service.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Vendor management",
+              "p": "Manages vendor relationships",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            },
+            {
+              "n": "Facilities support",
+              "p": "Supports physical locations",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Employee services",
+              "p": "Provides staff administrative services",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            }
+          ],
+          "tier": "Commodity",
+          "spend": 18.6,
+          "tgt": 5,
+          "apps": [
+            "app-workday",
+            "app-m365",
+            "app-quickbooks"
+          ],
+          "owner": "Sara Lopez — VP Enterprise Operations",
+          "gap": 4,
+          "ps": 24
+        }
+      ]
+    },
+    {
+      "name": "Security, Risk & Trust",
+      "desc": "Protect data, ensure compliance, and maintain safe, reliable operation of the healthcare platform.",
+      "color": "#7B4D88",
+      "owner": "Aaron Webb — Chief Information Security Officer",
+      "caps": [
+        {
+          "id": "l2-identity-access-control",
+          "n": "Identity & Access Control",
+          "p": "Every actor (patient, clinician, staff, partner) is authenticated and authorized for only what their role permits.",
+          "m": 3,
+          "pa": 4,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Authentication",
+              "p": "Verifies identity",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Access authorization",
+              "p": "Grants permissions",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            },
+            {
+              "n": "Role management",
+              "p": "Assigns user roles",
+              "m": 4,
+              "pa": 4,
+              "s": 4,
+              "tgt": 5,
+              "gap": 1,
+              "ps": 16
+            }
+          ],
+          "tier": "Commodity",
+          "spend": 2.8,
+          "tgt": 5,
+          "apps": [
+            "app-okta",
+            "app-m365"
+          ],
+          "owner": "Aaron Webb — Chief Information Security Officer",
+          "gap": 2,
+          "ps": 32
+        },
+        {
+          "id": "l2-privacy-compliance",
+          "n": "Privacy & Compliance",
+          "p": "Patient health information is handled in compliance with applicable privacy law, with consent governed and activity audited.",
+          "m": 1,
+          "pa": 3,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Health information privacy compliance",
+              "p": "Enforces privacy rules",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            },
+            {
+              "n": "Consent governance",
+              "p": "Manages patient permissions",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            },
+            {
+              "n": "Audit trails",
+              "p": "Records activity history",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            }
+          ],
+          "tier": "Core",
+          "spend": 1.9,
+          "tgt": 5,
+          "apps": [
+            "app-onetrust",
+            "app-athena"
+          ],
+          "owner": "Aaron Webb — Chief Information Security Officer",
+          "gap": 4,
+          "ps": 36
+        },
+        {
+          "id": "l2-threat-risk-management",
+          "n": "Threat & Risk Management",
+          "p": "Threats are detected, incidents are responded to, and vulnerabilities are assessed continuously.",
+          "m": 1,
+          "pa": 3,
+          "s": 4,
+          "subs": [
+            {
+              "n": "Monitoring & detection",
+              "p": "Detects threats",
+              "m": 1,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 24
+            },
+            {
+              "n": "Incident response",
+              "p": "Responds to breaches",
+              "m": 2,
+              "pa": 3,
+              "s": 4,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 36
+            },
+            {
+              "n": "Risk assessments",
+              "p": "Evaluates vulnerabilities",
+              "m": 3,
+              "pa": 3,
+              "s": 3,
+              "tgt": 5,
+              "gap": 2,
+              "ps": 18
+            }
+          ],
+          "tier": "Core",
+          "spend": 4.6,
+          "tgt": 5,
+          "apps": [
+            "app-crowd",
+            "app-datadog",
+            "app-okta"
+          ],
+          "owner": "Aaron Webb — Chief Information Security Officer",
+          "gap": 4,
+          "ps": 48
+        },
+        {
+          "id": "l2-trust-transparency",
+          "n": "Trust & Transparency",
+          "p": "Patients are informed of how their data is used, and the organization meets its regulatory reporting obligations.",
+          "m": 1,
+          "pa": 2,
+          "s": 3,
+          "subs": [
+            {
+              "n": "Patient disclosures",
+              "p": "Provides required notices",
+              "m": 1,
+              "pa": 1,
+              "s": 1,
+              "tgt": 5,
+              "gap": 4,
+              "ps": 4
+            },
+            {
+              "n": "Data usage transparency",
+              "p": "Explains data usage",
+              "m": 2,
+              "pa": 2,
+              "s": 3,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 18
+            },
+            {
+              "n": "Regulatory reporting",
+              "p": "Reports to regulators",
+              "m": 2,
+              "pa": 2,
+              "s": 2,
+              "tgt": 5,
+              "gap": 3,
+              "ps": 12
+            }
+          ],
+          "tier": "Commodity",
+          "spend": 0.8,
+          "tgt": 5,
+          "apps": [
+            "app-onetrust"
+          ],
+          "owner": "Aaron Webb — Chief Information Security Officer",
+          "gap": 4,
+          "ps": 24
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-athena",
+      "name": "Athena Health",
+      "vendor": "athenahealth",
+      "type": "EHR / Billing",
+      "cost": 18.2,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-bcare",
+      "name": "BeaconCare",
+      "vendor": "Internal",
+      "type": "Intake & Triage",
+      "cost": 6.8,
+      "status": "strategic",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-schedmd",
+      "name": "ScheduleMD",
+      "vendor": "Internal",
+      "type": "Scheduling",
+      "cost": 4.4,
+      "status": "invest",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-sf",
+      "name": "Salesforce Health Cloud",
+      "vendor": "Salesforce",
+      "type": "CRM / Demand",
+      "cost": 5.1,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-twilio",
+      "name": "Twilio Engage",
+      "vendor": "Twilio",
+      "type": "Messaging",
+      "cost": 2.6,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-five9",
+      "name": "Five9 Contact Center",
+      "vendor": "Five9",
+      "type": "Contact Center",
+      "cost": 7.2,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-portal",
+      "name": "Patient Portal",
+      "vendor": "Internal",
+      "type": "Patient Self-Service",
+      "cost": 3.4,
+      "status": "strategic",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-phreesia",
+      "name": "Phreesia",
+      "vendor": "Phreesia",
+      "type": "Patient Intake",
+      "cost": 2.1,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-zocdoc",
+      "name": "Zocdoc",
+      "vendor": "Zocdoc",
+      "type": "Marketplace",
+      "cost": 1.6,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-availity",
+      "name": "Availity RCM",
+      "vendor": "Availity",
+      "type": "Claims & Eligibility",
+      "cost": 4.8,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-symplr",
+      "name": "Symplr",
+      "vendor": "Symplr",
+      "type": "Credentialing",
+      "cost": 1.4,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-workday",
+      "name": "Workday",
+      "vendor": "Workday",
+      "type": "HRIS",
+      "cost": 6.2,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-snowflake",
+      "name": "Snowflake",
+      "vendor": "Snowflake",
+      "type": "Data Platform",
+      "cost": 4.6,
+      "status": "strategic",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-databricks",
+      "name": "Databricks",
+      "vendor": "Databricks",
+      "type": "ML Platform",
+      "cost": 2.2,
+      "status": "invest",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-tableau",
+      "name": "Tableau",
+      "vendor": "Salesforce",
+      "type": "BI",
+      "cost": 1.8,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-okta",
+      "name": "Okta",
+      "vendor": "Okta",
+      "type": "Identity",
+      "cost": 2.1,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-mulesoft",
+      "name": "MuleSoft",
+      "vendor": "Salesforce",
+      "type": "Integration",
+      "cost": 3.2,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-m365",
+      "name": "Microsoft 365",
+      "vendor": "Microsoft",
+      "type": "Productivity",
+      "cost": 5.4,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-crowd",
+      "name": "CrowdStrike Falcon",
+      "vendor": "CrowdStrike",
+      "type": "Endpoint Security",
+      "cost": 2.8,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-datadog",
+      "name": "Datadog",
+      "vendor": "Datadog",
+      "type": "Observability",
+      "cost": 1.8,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-onetrust",
+      "name": "OneTrust",
+      "vendor": "OneTrust",
+      "type": "Privacy / Consent",
+      "cost": 0.9,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-jira",
+      "name": "Jira Service Mgmt",
+      "vendor": "Atlassian",
+      "type": "ITSM",
+      "cost": 1.2,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-confluence",
+      "name": "Confluence",
+      "vendor": "Atlassian",
+      "type": "Knowledge",
+      "cost": 0.8,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-surescripts",
+      "name": "Surescripts",
+      "vendor": "Surescripts",
+      "type": "e-Prescribing",
+      "cost": 1.4,
+      "status": "strategic",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-fivetran",
+      "name": "Fivetran",
+      "vendor": "Fivetran",
+      "type": "Data Pipelines",
+      "cost": 0.9,
+      "status": "invest",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-nextgen",
+      "name": "NextGen",
+      "vendor": "NextGen",
+      "type": "Legacy EHR (regional)",
+      "cost": 3.2,
+      "status": "retire",
+      "lifecycle": "Sunset"
+    },
+    {
+      "id": "app-quickbooks",
+      "name": "QuickBooks Ent",
+      "vendor": "Intuit",
+      "type": "Finance (regional)",
+      "cost": 0.4,
+      "status": "retire",
+      "lifecycle": "Sunset"
+    },
+    {
+      "id": "app-zendesk",
+      "name": "Zendesk",
+      "vendor": "Zendesk",
+      "type": "Support Tickets",
+      "cost": 1.1,
+      "status": "tolerate",
+      "lifecycle": "Plateau"
+    },
+    {
+      "id": "app-segment",
+      "name": "Segment CDP",
+      "vendor": "Twilio",
+      "type": "Customer Data",
+      "cost": 1.4,
+      "status": "invest",
+      "lifecycle": "Invest"
+    },
+    {
+      "id": "app-dialpad",
+      "name": "Dialpad AI",
+      "vendor": "Dialpad",
+      "type": "Voice + Transcription",
+      "cost": 1.2,
+      "status": "invest",
+      "lifecycle": "Invest"
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "i-1",
+      "name": "AI Patient–Clinician Matching v2",
+      "caps": [
+        "l2-clinical-triage-matching"
+      ],
+      "horizon": "Now",
+      "cost": 3.8,
+      "status": "In flight",
+      "owner": "Maya Chen",
+      "outcome": "+12% first-fit booking, −18% rematches",
+      "confidence": "High"
+    },
+    {
+      "id": "i-2",
+      "name": "Denials Recovery Automation",
+      "caps": [
+        "l2-claims-management"
+      ],
+      "horizon": "Now",
+      "cost": 2.4,
+      "status": "In flight",
+      "owner": "Tom Bauer",
+      "outcome": "$11M annual capture",
+      "confidence": "High"
+    },
+    {
+      "id": "i-3",
+      "name": "Ambient Documentation (pilot → scale)",
+      "caps": [
+        "l2-clinical-documentation",
+        "l2-intelligent-automation"
+      ],
+      "horizon": "Now",
+      "cost": 6.2,
+      "status": "Scaling",
+      "owner": "Dr. Marcus Reed",
+      "outcome": "−45 min/clinician/day",
+      "confidence": "Medium"
+    },
+    {
+      "id": "i-4",
+      "name": "Unified Scheduling Platform",
+      "caps": [
+        "l2-scheduling-placement",
+        "l2-workforce-operations"
+      ],
+      "horizon": "Next",
+      "cost": 8.6,
+      "status": "Approved",
+      "owner": "Lisa Okafor",
+      "outcome": "Retire 3 regional schedulers",
+      "confidence": "Medium"
+    },
+    {
+      "id": "i-5",
+      "name": "Measurement-Based Care Rollout",
+      "caps": [
+        "l2-measurement-based-care",
+        "l2-care-pathways"
+      ],
+      "horizon": "Next",
+      "cost": 3.2,
+      "status": "Approved",
+      "owner": "Dr. Priya Patel",
+      "outcome": "Coverage 24% → 75%",
+      "confidence": "High"
+    },
+    {
+      "id": "i-6",
+      "name": "Patient Portal 3.0",
+      "caps": [
+        "l2-self-service",
+        "l2-experience-personalization",
+        "l2-session-journey-management"
+      ],
+      "horizon": "Next",
+      "cost": 4.8,
+      "status": "Proposed",
+      "owner": "Janelle Park",
+      "outcome": "Self-service deflection +30%",
+      "confidence": "Medium"
+    },
+    {
+      "id": "i-7",
+      "name": "Data Quality Remediation Sprint",
+      "caps": [
+        "l2-data-foundation"
+      ],
+      "horizon": "Now",
+      "cost": 1.6,
+      "status": "In flight",
+      "owner": "Raj Mehta",
+      "outcome": "Patient match rate 91% → 98%",
+      "confidence": "High"
+    },
+    {
+      "id": "i-8",
+      "name": "NextGen Sunset (Western region)",
+      "caps": [
+        "l2-encounter-management",
+        "l2-clinical-documentation"
+      ],
+      "horizon": "Next",
+      "cost": 5.4,
+      "status": "Approved",
+      "owner": "David Kim",
+      "outcome": "$3.2M run-rate savings",
+      "confidence": "Medium"
+    },
+    {
+      "id": "i-9",
+      "name": "Referral Partner API Network",
+      "caps": [
+        "l2-partner-integrations",
+        "l2-capability-externalization"
+      ],
+      "horizon": "Later",
+      "cost": 2.8,
+      "status": "Proposed",
+      "owner": "David Kim",
+      "outcome": "+8% qualified referrals",
+      "confidence": "Low"
+    },
+    {
+      "id": "i-10",
+      "name": "Population Health Cohort Engine",
+      "caps": [
+        "l2-population-health",
+        "l2-decision-intelligence"
+      ],
+      "horizon": "Later",
+      "cost": 4.2,
+      "status": "Proposed",
+      "owner": "Dr. Priya Patel",
+      "outcome": "Relapse detection +40%",
+      "confidence": "Low"
+    },
+    {
+      "id": "i-11",
+      "name": "Incident Response Modernization",
+      "caps": [
+        "l2-threat-risk-management"
+      ],
+      "horizon": "Now",
+      "cost": 2.1,
+      "status": "In flight",
+      "owner": "Aaron Webb",
+      "outcome": "MTTD 4h → 22min",
+      "confidence": "High"
+    },
+    {
+      "id": "i-12",
+      "name": "Workforce Capacity Forecasting",
+      "caps": [
+        "l2-workforce-operations",
+        "l2-decision-intelligence"
+      ],
+      "horizon": "Later",
+      "cost": 1.8,
+      "status": "Proposed",
+      "owner": "Lisa Okafor",
+      "outcome": "Utilization +6 pts",
+      "confidence": "Medium"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+    "keys": {
+      "email": {
+        "names": [
+          "email",
+          "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress"
+        ]
+      },
+      "groups": {
+        "names": [
+          "groups",
+          "http://schemas.microsoft.com/ws/2008/06/identity/claims/groups"
+        ],
+        "array": true
+      },
+      "first_name": {
+        "names": [
+          "givenname",
+          "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname"
+        ]
+      },
+      "last_name": {
+        "names": [
+          "surname",
+          "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname"
+        ]
+      },
+      "name": {
+        "names": [
+          "name",
+          "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name"
+        ]
+      }
+    }
+  }
+  
